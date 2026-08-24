@@ -1,0 +1,23 @@
+{
+  "kind": "agnes_video",
+  "mode": "image_to_video",
+  "model": "agnes-video-v2.0",
+  "task_id": "video_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDphZ25lcy12aWRlby12Mi4wO3ZpZGVvX2lkOnZpZGVvXzBlYzVmYjBhYmJjNjQ4OThhYjJmM2Y2YzYzNzZhYjhh",
+  "original_prompt": "Cat gives slow blink beside IAMS bag",
+  "enhanced_prompt": "A fluffy orange cat with green eyes sits beside an orange IAMS cat food bag, slowly blinking at the camera in a warm sunlit living room, gentle tail swish, soft breathing, cinematic slow pan toward the cat, golden hour lighting, cozy home atmosphere, smooth professional commercial style.",
+  "width": 720,
+  "height": 1280,
+  "num_frames": 241,
+  "frame_rate": 24,
+  "actual_size": "704x1280",
+  "seed": null,
+  "negative_prompt": "distorted, blurry, low quality, shaky camera, overexposed, underexposed",
+  "reference_image": "https://platform-outputs.agnes-ai.space/images/t2i/8dab5e75226840e184544765ff22266e.png",
+  "remote_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/video_0ec5fb0abbc64898ab2f3f6c6376ab8a.mp4",
+  "local_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\videos\\agnes-video-20260824-110543-01a0337298ab7903a9c6dc57ece5a904.mp4",
+  "metadata_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\videos\\agnes-video-20260824-110543-01a0337298ab7903a9c6dc57ece5a904.json",
+  "mime_type": "video/mp4",
+  "bytes": 2473428,
+  "duration_seconds": null,
+  "created_at": "2026-08-24T11:05:43.339478+00:00"
+}

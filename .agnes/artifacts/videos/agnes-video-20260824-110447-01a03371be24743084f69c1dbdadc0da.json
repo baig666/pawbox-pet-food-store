@@ -1,0 +1,23 @@
+{
+  "kind": "agnes_video",
+  "mode": "image_to_video",
+  "model": "agnes-video-v2.0",
+  "task_id": "video_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDphZ25lcy12aWRlby12Mi4wO3ZpZGVvX2lkOnZpZGVvXzAwYzVlZTE4NWMxNjQ2OGU5YmI4Njc2NGZiMmQ2NTMw",
+  "original_prompt": "Cat eating then looking up at camera",
+  "enhanced_prompt": "A cute fluffy orange cat eating happily from a ceramic bowl then looking up at camera with big curious green eyes and satisfied expression, soft home background, warm natural lighting, gentle camera tilt up, smooth professional commercial style.",
+  "width": 720,
+  "height": 1280,
+  "num_frames": 121,
+  "frame_rate": 24,
+  "actual_size": "704x1280",
+  "seed": null,
+  "negative_prompt": "distorted, blurry, low quality, shaky camera, overexposed, underexposed",
+  "reference_image": "https://platform-outputs.agnes-ai.space/images/t2i/3f8bb689505f4c719a231e67860739a3.png",
+  "remote_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/video_00c5ee185c16468e9bb86764fb2d6530.mp4",
+  "local_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\videos\\agnes-video-20260824-110447-01a03371be24743084f69c1dbdadc0da.mp4",
+  "metadata_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\videos\\agnes-video-20260824-110447-01a03371be24743084f69c1dbdadc0da.json",
+  "mime_type": "video/mp4",
+  "bytes": 1878783,
+  "duration_seconds": null,
+  "created_at": "2026-08-24T11:04:47.396257400+00:00"
+}

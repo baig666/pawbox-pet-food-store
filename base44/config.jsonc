@@ -1,0 +1,7 @@
+# base44
+name: pawbox-pet-food-store
+description: Premium Pet Food Subscription Store - PawBox
+site:
+  build_command: ""
+  output_dir: .
+  base_path: /

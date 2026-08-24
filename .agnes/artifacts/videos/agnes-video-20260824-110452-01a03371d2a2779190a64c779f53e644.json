@@ -1,0 +1,23 @@
+{
+  "kind": "agnes_video",
+  "mode": "image_to_video",
+  "model": "agnes-video-v2.0",
+  "task_id": "video_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDphZ25lcy12aWRlby12Mi4wO3ZpZGVvX2lkOnZpZGVvX2E2Mjc1MmI5NWEzODQ3ZjU5NTAxZDMzMzcyMzg0MWVl",
+  "original_prompt": "Cat rushes over hearing IAMS bag",
+  "enhanced_prompt": "A happy fluffy orange cat with green eyes hears a sound and rushes excitedly across a cozy living room toward camera, ears perked, tail high, paws moving fast, warm sunlight through window, cinematic tracking shot, smooth professional commercial style.",
+  "width": 720,
+  "height": 1280,
+  "num_frames": 121,
+  "frame_rate": 24,
+  "actual_size": "704x1280",
+  "seed": null,
+  "negative_prompt": "distorted, blurry, low quality, shaky camera, overexposed, underexposed",
+  "reference_image": "https://platform-outputs.agnes-ai.space/images/t2i/78ac7fd0318d4056b13c2264c435a5b1.png",
+  "remote_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/video_a62752b95a3847f59501d333723841ee.mp4",
+  "local_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\videos\\agnes-video-20260824-110452-01a03371d2a2779190a64c779f53e644.mp4",
+  "metadata_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\videos\\agnes-video-20260824-110452-01a03371d2a2779190a64c779f53e644.json",
+  "mime_type": "video/mp4",
+  "bytes": 2152469,
+  "duration_seconds": null,
+  "created_at": "2026-08-24T11:04:52.642661+00:00"
+}

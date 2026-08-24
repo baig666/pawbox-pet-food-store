@@ -1,0 +1,20 @@
+{
+  "kind": "webpage_snapshot",
+  "url": "https://docs.base44.com/developers/references/cli/get-started/overview",
+  "final_url": "https://docs.base44.com/developers/references/cli/get-started/overview",
+  "status": 200,
+  "read_status": "blocked",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-08-24T13:07:22.472437300+00:00",
+  "title": "CLI Overview - Base44 Support Documentation",
+  "description": "Build and manage Base44 apps from the command line",
+  "site_name": "Base44 Support Documentation",
+  "published_at": null,
+  "source_type": "documentation",
+  "text": "",
+  "quote_candidates": [],
+  "word_count": 0,
+  "truncated": false,
+  "blocked": true,
+  "source": "direct_http"
+}

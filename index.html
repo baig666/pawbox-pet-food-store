@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawBox — Premium Pet Food Subscription</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">PawBox</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#subscriptions">Subscriptions</a></li>
+                <li><a href="#my-pets">My Pets</a></li>
+                <li><a href="#recommendations">For You</a></li>
+                <li><a href="#orders">Orders</a></li>
+            </ul>
+            <div class="nav-actions" id="navActions">
+                <button class="btn-outline" id="loginBtn">Login</button>
+                <button class="btn-primary" id="cartBtn">🛒 Cart (0)</button>
+                <button class="btn-icon" id="notifBtn" title="Notifications">🔔</button>
+                <button class="btn-icon" id="wishlistBtn" title="Wishlist">♡</button>
+            </div>
+            <div class="mobile-menu" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" onclick="closeMobileMenu()">Home</a></li>
+            <li><a href="#products" onclick="closeMobileMenu()">Products</a></li>
+            <li><a href="#subscriptions" onclick="closeMobileMenu()">Subscriptions</a></li>
+            <li><a href="#my-pets" onclick="closeMobileMenu()">My Pets</a></li>
+            <li><a href="#recommendations" onclick="closeMobileMenu()">For You</a></li>
+            <li><a href="#orders" onclick="closeMobileMenu()">Orders</a></li>
+            <li><a href="#" onclick="closeMobileMenu(); openModal('wishlistModal')">Wishlist</a></li>
+            <li><a href="#" onclick="closeMobileMenu(); openModal('notifModal')">Notifications</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">🎉 First box 50% off!</div>
+                <h1>Nutritious Meals,<br><span class="highlight">Delivered to Your Door</span></h1>
+                <p>Personalized pet food subscriptions tailored to your pet's unique needs. Fresh, vet-approved recipes delivered on your schedule.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary btn-large" onclick="scrollToSection('products')">Shop Now</button>
+                    <button class="btn-secondary btn-large" onclick="scrollToSection('subscriptions')">How It Works</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Happy Pets</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9★</span>
+                        <span class="stat-label">Rating</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Natural</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="C:\Users\Adnan\.agnes\temporary\2026-08-24\20260824_1\work\.agnes\artifacts\images\agnes-image-20260824-124525-01a033cde02d7340ba219b5f181a54a9.png" alt="Happy cat with pet food">
+                <div class="hero-floating-card card-1">
+                    <span class="card-icon">📦</span>
+                    <span class="card-text">Free delivery</span>
+                </div>
+                <div class="hero-floating-card card-2">
+                    <span class="card-icon">⭐</span>
+                    <span class="card-text">Vet approved</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="subscriptions" class="how-it-works">
+        <div class="section-header">
+            <span class="section-tag">Simple & Easy</span>
+            <h2>How PawBox Works</h2>
+            <p>Get the perfect food for your pet in just 3 easy steps</p>
+        </div>
+        <div class="steps-container">
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <div class="step-icon">🐕</div>
+                <h3>Create Pet Profile</h3>
+                <p>Tell us about your pet's breed, age, weight, and dietary needs</p>
+            </div>
+            <div class="step-connector">→</div>
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <div class="step-icon">🎯</div>
+                <h3>Get Personalized Plan</h3>
+                <p>Our nutrition engine recommends the perfect food combination</p>
+            </div>
+            <div class="step-connector">→</div>
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <div class="step-icon">📦</div>
+                <h3>Automated Deliveries</h3>
+                <p>Choose your schedule and we'll deliver fresh food right to your door</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="section-header">
+            <span class="section-tag">Our Products</span>
+            <h2>Premium Pet Food</h2>
+            <p>Hand-picked, vet-approved meals for your furry family members</p>
+        </div>
+        <div class="product-filters">
+            <button class="filter-btn active" data-filter="all">All Products</button>
+            <button class="filter-btn" data-filter="cat">🐱 Cats</button>
+            <button class="filter-btn" data-filter="dog">🐕 Dogs</button>
+            <button class="filter-btn" data-filter="sens">Sensitive Stomach</button>
+            <button class="filter-btn" data-filter="weight">Weight Control</button>
+            <button class="filter-btn" data-filter="dry">Dry Food</button>
+            <button class="filter-btn" data-filter="wet">Wet Food</button>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <!-- My Pets Section -->
+    <section id="my-pets" class="my-pets">
+        <div class="section-header">
+            <span class="section-tag">Pet Profiles</span>
+            <h2>My Pets</h2>
+            <p>Manage your pet profiles for personalized recommendations</p>
+        </div>
+        <div class="pets-container" id="petsContainer"></div>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section id="recommendations" class="recommendations">
+        <div class="section-header">
+            <span class="section-tag">AI Powered</span>
+            <h2>Recommended for You</h2>
+            <p>Personalized meal plans based on your pet's profile</p>
+        </div>
+        <div class="recommendations-layout">
+            <div class="recommendations-info">
+                <div class="recommendation-feature">
+                    <div class="feature-icon">🧬</div>
+                    <div>
+                        <h4>Nutrition Analysis</h4>
+                        <p>AI-powered analysis of your pet's dietary needs</p>
+                    </div>
+                </div>
+                <div class="recommendation-feature">
+                    <div class="feature-icon">📅</div>
+                    <div>
+                        <h4>Smart Reminders</h4>
+                        <p>Never run out of food with automatic refill alerts</p>
+                    </div>
+                </div>
+                <div class="recommendation-feature">
+                    <div class="feature-icon">👨‍⚕️</div>
+                    <div>
+                        <h4>Vet Approved</h4>
+                        <p>All recipes reviewed by certified veterinarians</p>
+                    </div>
+                </div>
+            </div>
+            <div class="recommendations-preview" id="recommendationsPreview"></div>
+        </div>
+    </section>
+
+    <!-- Orders Section -->
+    <section id="orders" class="orders">
+        <div class="section-header">
+            <span class="section-tag">Your Orders</span>
+            <h2>Order History</h2>
+            <p>Track your deliveries and reorder favorites</p>
+        </div>
+        <div id="ordersContainer"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="logo">
+                    <span class="logo-icon">🐾</span>
+                    <span class="logo-text">PawBox</span>
+                </div>
+                <p>Premium pet food subscriptions for happy, healthy pets.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#subscriptions">How It Works</a></li>
+                    <li><a href="#my-pets">My Pets</a></li>
+                    <li><a href="#recommendations">For You</a></li>
+                    <li><a href="#orders">Orders</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Stay Connected</h4>
+                <div class="social-links">
+                    <a href="#">📘</a>
+                    <a href="#">📸</a>
+                    <a href="#">🐦</a>
+                    <a href="#">📺</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PawBox. All rights reserved. Made with ❤️ for pets.</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content login-modal">
+            <span class="modal-close" onclick="closeModal('loginModal')">&times;</span>
+            <div class="modal-body">
+                <div class="login-tabs">
+                    <button class="login-tab active" onclick="switchLoginTab('login')">Login</button>
+                    <button class="login-tab" onclick="switchLoginTab('register')">Register</button>
+                </div>
+                
+                <!-- Login Form -->
+                <form id="loginForm" onsubmit="handleLogin(event)">
+                    <h2>Welcome Back! 👋</h2>
+                    <p class="form-subtitle">Sign in to manage your pets and subscriptions</p>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="loginEmail" required placeholder="you@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="loginPassword" required placeholder="Enter your password">
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe"> Remember me
+                        </label>
+                        <a href="#" class="forgot-link" onclick="showToast('Password reset link sent to your email!', 'success')">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">Sign In</button>
+                    <div class="divider">
+                        <span>or continue with</span>
+                    </div>
+                    <div class="social-login">
+                        <button type="button" class="btn-social btn-google" onclick="socialLogin('Google')">🔍 Google</button>
+                        <button type="button" class="btn-social btn-facebook" onclick="socialLogin('Facebook')">📘 Facebook</button>
+                    </div>
+                </form>
+
+                <!-- Register Form -->
+                <form id="registerForm" style="display: none;" onsubmit="handleRegister(event)">
+                    <h2>Create Account 🐾</h2>
+                    <p class="form-subtitle">Join thousands of happy pet parents</p>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name</label>
+                            <input type="text" id="regFirstName" required placeholder="John">
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name</label>
+                            <input type="text" id="regLastName" required placeholder="Doe">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="regEmail" required placeholder="you@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="regPassword" required placeholder="Min. 8 characters" minlength="8">
+                    </div>
+                    <div class="form-group">
+                        <label>Confirm Password</label>
+                        <input type="password" id="regConfirmPassword" required placeholder="Re-enter password">
+                    </div>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="agreeTerms" required> I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                    </label>
+                    <button type="submit" class="btn-primary btn-full">Create Account</button>
+                    <div class="divider">
+                        <span>or sign up with</span>
+                    </div>
+                    <div class="social-login">
+                        <button type="button" class="btn-social btn-google" onclick="socialLogin('Google')">🔍 Google</button>
+                        <button type="button" class="btn-social btn-facebook" onclick="socialLogin('Facebook')">📘 Facebook</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Quick View Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content product-modal">
+            <span class="modal-close" onclick="closeModal('productModal')">&times;</span>
+            <div class="modal-body" id="productModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Pet Modal -->
+    <div class="modal" id="petModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('petModal')">&times;</span>
+            <div class="modal-body">
+                <h2 id="petModalTitle">Add New Pet</h2>
+                <form id="petForm" onsubmit="savePet(event)">
+                    <input type="hidden" id="petId">
+                    <div class="form-group">
+                        <label>Pet Name</label>
+                        <input type="text" id="petName" required placeholder="e.g., Whiskers">
+                    </div>
+                    <div class="form-group">
+                        <label>Species</label>
+                        <select id="petSpecies" required onchange="updateBreedOptions()">
+                            <option value="">Select species</option>
+                            <option value="cat">Cat</option>
+                            <option value="dog">Dog</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Breed</label>
+                        <select id="petBreed" required>
+                            <option value="">Select breed</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Age (years)</label>
+                        <input type="number" id="petAge" required min="0" max="30" step="0.5" placeholder="e.g., 3">
+                    </div>
+                    <div class="form-group">
+                        <label>Weight (kg)</label>
+                        <input type="number" id="petWeight" required min="0.5" max="100" step="0.1" placeholder="e.g., 5.5">
+                    </div>
+                    <div class="form-group">
+                        <label>Activity Level</label>
+                        <select id="petActivity">
+                            <option value="low">Low (Indoor/Senior)</option>
+                            <option value="medium" selected>Medium (Average)</option>
+                            <option value="high">High (Active/Working)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Dietary Needs</label>
+                        <select id="petDiet">
+                            <option value="standard">Standard</option>
+                            <option value="sensitive">Sensitive Stomach</option>
+                            <option value="weight">Weight Management</option>
+                            <option value="joint">Joint Support</option>
+                            <option value="puppy">Puppy/Kitten</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">Save Pet Profile</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content cart-modal">
+            <span class="modal-close" onclick="closeModal('cartModal')">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cartItems"></div>
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+                <button class="btn-primary btn-full" onclick="checkout()">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-content checkout-modal">
+            <span class="modal-close" onclick="closeModal('checkoutModal')">&times;</span>
+            <div class="modal-body">
+                <h2>Checkout 🛍️</h2>
+                <div class="checkout-steps">
+                    <div class="checkout-step active" data-step="1">
+                        <span class="step-num">1</span>
+                        <span class="step-label">Shipping</span>
+                    </div>
+                    <div class="checkout-step" data-step="2">
+                        <span class="step-num">2</span>
+                        <span class="step-label">Payment</span>
+                    </div>
+                    <div class="checkout-step" data-step="3">
+                        <span class="step-num">3</span>
+                        <span class="step-label">Confirm</span>
+                    </div>
+                </div>
+                
+                <!-- Step 1: Shipping -->
+                <form id="checkoutStep1" onsubmit="goToCheckoutStep(2)">
+                    <h3>Shipping Address</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name</label>
+                            <input type="text" id="shipFirstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name</label>
+                            <input type="text" id="shipLastName" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Address</label>
+                        <input type="text" id="shipAddress" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Apartment/Suite (optional)</label>
+                        <input type="text" id="shipApt">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>City</label>
+                            <input type="text" id="shipCity" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Zip Code</label>
+                            <input type="text" id="shipZip" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" id="shipPhone" required>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">Continue to Payment</button>
+                </form>
+
+                <!-- Step 2: Payment -->
+                <form id="checkoutStep2" style="display:none;" onsubmit="goToCheckoutStep(3)">
+                    <h3>Payment Method</h3>
+                    <div class="payment-methods">
+                        <label class="payment-method active">
+                            <input type="radio" name="payment" value="card" checked>
+                            <span>💳 Credit Card</span>
+                        </label>
+                        <label class="payment-method">
+                            <input type="radio" name="payment" value="paypal">
+                            <span>🅿️ PayPal</span>
+                        </label>
+                        <label class="payment-method">
+                            <input type="radio" name="payment" value="apple">
+                            <span>🍎 Apple Pay</span>
+                        </label>
+                    </div>
+                    <div id="cardFields">
+                        <div class="form-group">
+                            <label>Card Number</label>
+                            <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Expiry Date</label>
+                                <input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5">
+                            </div>
+                            <div class="form-group">
+                                <label>CVC</label>
+                                <input type="text" id="cardCvc" placeholder="123" maxlength="4">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Name on Card</label>
+                            <input type="text" id="cardName" placeholder="John Doe">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">Continue to Review</button>
+                </form>
+
+                <!-- Step 3: Confirm -->
+                <div id="checkoutStep3" style="display:none;">
+                    <h3>Order Summary</h3>
+                    <div id="checkoutSummary"></div>
+                    <button class="btn-primary btn-full" onclick="placeOrder()">Place Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist Modal -->
+    <div class="modal" id="wishlistModal">
+        <div class="modal-content wishlist-modal">
+            <span class="modal-close" onclick="closeModal('wishlistModal')">&times;</span>
+            <h2>My Wishlist ♡</h2>
+            <div id="wishlistItems"></div>
+        </div>
+    </div>
+
+    <!-- Notifications Modal -->
+    <div class="modal" id="notifModal">
+        <div class="modal-content notif-modal">
+            <span class="modal-close" onclick="closeModal('notifModal')">&×;</span>
+            <h2>Notifications 🔔</h2>
+            <div id="notifItems"></div>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div class="modal" id="profileModal">
+        <div class="modal-content profile-modal">
+            <span class="modal-close" onclick="closeModal('profileModal')">&times;</span>
+            <div class="modal-body">
+                <h2>My Profile 👤</h2>
+                <div class="profile-header">
+                    <div class="profile-avatar" id="profileAvatar">PP</div>
+                    <div class="profile-info">
+                        <h3 id="profileName">Pet Parent</h3>
+                        <p id="profileEmail">user@example.com</p>
+                    </div>
+                </div>
+                <form id="profileForm" onsubmit="saveProfile(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name</label>
+                            <input type="text" id="profFirstName" value="Pet">
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name</label>
+                            <input type="text" id="profLastName" value="Parent">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="profEmail" value="pet@example.com" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" id="profPhone" placeholder="+1 (555) 000-0000">
+                    </div>
+                    <div class="form-group">
+                        <label>Address</label>
+                        <input type="text" id="profAddress" placeholder="123 Pet Street">
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">Save Changes</button>
+                </form>
+                <button class="btn-outline btn-full" onclick="handleLogout()" style="margin-top: 1rem;">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subscription Management Modal -->
+    <div class="modal" id="subscriptionModal">
+        <div class="modal-content subscription-modal">
+            <span class="modal-close" onclick="closeModal('subscriptionModal')">&times;</span>
+            <div class="modal-body" id="subscriptionModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

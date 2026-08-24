@@ -1,0 +1,20 @@
+{
+  "kind": "webpage_snapshot",
+  "url": "https://github.com/yairm210/base44-site-template",
+  "final_url": "https://github.com/yairm210/base44-site-template",
+  "status": 200,
+  "read_status": "blocked",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-08-24T13:07:23.558836600+00:00",
+  "title": "GitHub - yairm210/base44-site-template: Create sites with base44 and use as standalone · GitHub",
+  "description": "Create sites with base44 and use as standalone. Contribute to yairm210/base44-site-template development by creating an account on GitHub.",
+  "site_name": "GitHub",
+  "published_at": null,
+  "source_type": "source_repo",
+  "text": "",
+  "quote_candidates": [],
+  "word_count": 0,
+  "truncated": false,
+  "blocked": true,
+  "source": "direct_http"
+}

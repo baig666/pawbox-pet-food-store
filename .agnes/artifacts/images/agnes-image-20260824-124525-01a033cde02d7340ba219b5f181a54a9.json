@@ -1,0 +1,17 @@
+{
+  "kind": "agnes_image",
+  "mode": "text_to_image",
+  "model": "agnes-image-2.1-flash",
+  "original_prompt": "Happy cat with pet food",
+  "enhanced_prompt": "A cute fluffy orange cat sitting next to a premium pet food bowl, happy and healthy, warm home setting, professional pet product photography style, bright orange and warm tones, 9:16 vertical format for mobile app showcase, high quality photorealistic.",
+  "size": "1K",
+  "remote_url": "https://platform-outputs.agnes-ai.space/images/t2i/9e5bb8657e874caf9a1fd0ef73c9164d.png",
+  "local_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\images\\agnes-image-20260824-124525-01a033cde02d7340ba219b5f181a54a9.png",
+  "metadata_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\images\\agnes-image-20260824-124525-01a033cde02d7340ba219b5f181a54a9.json",
+  "mime_type": "image/png",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 1473169,
+  "preview": null,
+  "created_at": "2026-08-24T12:45:25.421967600+00:00"
+}

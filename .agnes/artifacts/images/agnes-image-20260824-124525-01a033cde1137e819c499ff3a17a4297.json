@@ -1,0 +1,17 @@
+{
+  "kind": "agnes_image",
+  "mode": "text_to_image",
+  "model": "agnes-image-2.1-flash",
+  "original_prompt": "Happy dog with pet food",
+  "enhanced_prompt": "A happy golden retriever dog with a food bowl, healthy and energetic, professional pet product photography, warm inviting colors, 9:16 vertical format, high quality photorealistic.",
+  "size": "1K",
+  "remote_url": "https://platform-outputs.agnes-ai.space/images/t2i/a7aa02f5f440465bb65ea62715d4d0a7.png",
+  "local_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\images\\agnes-image-20260824-124525-01a033cde1137e819c499ff3a17a4297.png",
+  "metadata_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\images\\agnes-image-20260824-124525-01a033cde1137e819c499ff3a17a4297.json",
+  "mime_type": "image/png",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 1575743,
+  "preview": null,
+  "created_at": "2026-08-24T12:45:25.651939200+00:00"
+}

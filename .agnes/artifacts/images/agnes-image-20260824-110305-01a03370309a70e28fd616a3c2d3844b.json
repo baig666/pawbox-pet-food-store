@@ -1,0 +1,17 @@
+{
+  "kind": "agnes_image",
+  "mode": "text_to_image",
+  "model": "agnes-image-2.1-flash",
+  "original_prompt": "Cat playing, stretching, then curling up contentedly",
+  "enhanced_prompt": "A playful orange cat mid-stretch on a soft rug in a sunlit living room, body elongated, paws extended, tail curved up, then transition to same cat curled up asleep contentedly nearby, warm cozy atmosphere, photorealistic, 9:16 vertical format, 4K.",
+  "size": "1K",
+  "remote_url": "https://platform-outputs.agnes-ai.space/images/t2i/3f8bb689505f4c719a231e67860739a3.png",
+  "local_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\images\\agnes-image-20260824-110305-01a03370309a70e28fd616a3c2d3844b.png",
+  "metadata_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\images\\agnes-image-20260824-110305-01a03370309a70e28fd616a3c2d3844b.json",
+  "mime_type": "image/png",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 1676405,
+  "preview": null,
+  "created_at": "2026-08-24T11:03:05.626001500+00:00"
+}

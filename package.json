@@ -1,0 +1,10 @@
+{
+  "name": "pawbox-pet-food-store",
+  "version": "1.0.0",
+  "description": "Premium Pet Food Subscription Store",
+  "private": true,
+  "scripts": {
+    "start": "npx serve -s . -l 3000",
+    "deploy": "npx base44 site deploy"
+  }
+}

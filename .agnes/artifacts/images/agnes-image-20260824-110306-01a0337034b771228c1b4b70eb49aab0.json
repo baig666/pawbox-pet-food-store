@@ -1,0 +1,17 @@
+{
+  "kind": "agnes_image",
+  "mode": "text_to_image",
+  "model": "agnes-image-2.1-flash",
+  "original_prompt": "Cat hears the IAMS bag open and rushes over",
+  "enhanced_prompt": "A happy fluffy orange cat with green eyes hears a sound and rushes excitedly across a cozy living room floor toward the camera, ears perked up, tail high, motion blur on paws, warm sunlight streaming through window, shallow depth of field, photorealistic, 4K, vertical 9:16 format for social media reel.",
+  "size": "1K",
+  "remote_url": "https://platform-outputs.agnes-ai.space/images/t2i/78ac7fd0318d4056b13c2264c435a5b1.png",
+  "local_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\images\\agnes-image-20260824-110306-01a0337034b771228c1b4b70eb49aab0.png",
+  "metadata_path": "C:\\Users\\Adnan\\.agnes\\temporary\\2026-08-24\\20260824_1\\work\\.agnes\\artifacts\\images\\agnes-image-20260824-110306-01a0337034b771228c1b4b70eb49aab0.json",
+  "mime_type": "image/png",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 1543617,
+  "preview": null,
+  "created_at": "2026-08-24T11:03:06.679013100+00:00"
+}

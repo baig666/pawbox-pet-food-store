@@ -1,0 +1,20 @@
+{
+  "kind": "webpage_snapshot",
+  "url": "https://docs.base44.com/developers/skills/base44-cli/references/site-deploy",
+  "final_url": "https://docs.base44.com/developers/skills/base44-cli/references/site-deploy",
+  "status": 200,
+  "read_status": "blocked",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-08-24T13:07:15.366029700+00:00",
+  "title": "base44 site deploy - Base44 Support Documentation",
+  "description": "Deploy built site files to Base44 hosting.",
+  "site_name": "Base44 Support Documentation",
+  "published_at": null,
+  "source_type": "documentation",
+  "text": "",
+  "quote_candidates": [],
+  "word_count": 0,
+  "truncated": false,
+  "blocked": true,
+  "source": "direct_http"
+}
