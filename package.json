@@ -6,5 +6,8 @@
   "scripts": {
     "start": "npx serve -s . -l 3000",
     "deploy": "npx base44 site deploy"
+  },
+  "dependencies": {
+    "vite": "^8.2.2"
   }
 }
